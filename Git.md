@@ -12,7 +12,7 @@ develop, las ramas generalmente se crean apartir de develop
 
 ## Implementacion
 
-Creacion del flujo
+Creacion del flujo <br>
 git flow init
 
 Creacion de una rama de funciones
