@@ -9,3 +9,18 @@ tambien es conveniente etiquetar todas las confirmaciones con un numero de versi
  
 Cada nueva caracteristica debe residir en su propia rama (feature), cuando la caracteristica esta completa debe fusionarse con
 develop, las ramas generalmente se crean apartir de develop
+
+## Implementacion
+
+Creacion del flujo
+git flow init
+
+Creacion de una rama de funciones
+git flow feature start feature_name
+
+Terminar el proceso
+git flow feature finish feature_name
+
+![image](https://github.com/user-attachments/assets/8449f586-6515-4dff-9ffa-3c4e382705e8)
+
+
