@@ -12,14 +12,23 @@ develop, las ramas generalmente se crean apartir de develop
 
 ## Implementacion
 
-Creacion del flujo <br>
-git flow init
+Inicializar, este comando configura las ramas predeterminadas como master y develop <br>
+git flow init <br>
 
-Creacion de una rama de funciones <br>
+Te pedira que confirmes o modifiques los nombres de las ramas principales
+1. Master branch: master (esto es donde irá el código de producción).
+2. Develop branch: develop (donde se desarrollan nuevas características).
+3. Feature branches prefix: feature/ (las ramas de características tendrán este prefijo).
+4. Release branches prefix: release/ (las ramas de liberación tendrán este prefijo)
+5. Hotfix branches prefix: hotfix/ (las ramas de corrección urgente tendrán este prefijo)
+
+Crear una rama de caracteristicas (feature branch) basada en la rama develop <br>
 git flow feature start feature_name
 
-Terminar el proceso <br>
+Finalizar una rama de caracteristica (feature finish) <br>
 git flow feature finish feature_name
+
+
 
 ![image](https://github.com/user-attachments/assets/8449f586-6515-4dff-9ffa-3c4e382705e8)
 
