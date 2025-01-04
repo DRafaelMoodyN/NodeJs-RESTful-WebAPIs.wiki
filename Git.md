@@ -15,10 +15,10 @@ develop, las ramas generalmente se crean apartir de develop
 Creacion del flujo <br>
 git flow init
 
-Creacion de una rama de funciones
+Creacion de una rama de funciones <br>
 git flow feature start feature_name
 
-Terminar el proceso
+Terminar el proceso <br>
 git flow feature finish feature_name
 
 ![image](https://github.com/user-attachments/assets/8449f586-6515-4dff-9ffa-3c4e382705e8)
