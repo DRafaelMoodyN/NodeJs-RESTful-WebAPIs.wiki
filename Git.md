@@ -1,0 +1,11 @@
+# git flow init
+
+Que es git flow init?
+Modelo de ramificacion, utilizado para proyectos que tienen un ciclo de vida programado y para la mejor practica de devOps.
+
+Como funciona?
+Este flujo utiliza 2 ramas para registrar el historial del projecto, la rama main de version oficial y develop rama de integracion,
+tambien es conveniente etiquetar todas las confirmaciones con un numero de version
+ 
+Cada nueva caracteristica debe residir en su propia rama (feature), cuando la caracteristica esta completa debe fusionarse con
+develop, las ramas generalmente se crean apartir de develop
